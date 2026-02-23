@@ -1,0 +1,26 @@
+# PROMPT MAESTRO PARA GENERAR EL PROYECTO (VERSIÓN 3.0 - FULL MULTIPLATAFORMA)
+
+Copia y pega este texto para replicar el sistema completo sin errores de conexión:
+
+"Genera un proyecto educativo avanzado (.NET 9) con las siguientes especificaciones técnicas:
+
+1. **BASE DE DATOS (SQL Server)**:
+   - Nombre: `LoginDB`. Tablas: `Roles` (1-Admin, 2-Vendedor, 3-Almacen, 4-Supervisor) y `Usuarios`.
+   - Usuarios: JUANCITO (Admin), DARIEL (Vendedor), LORENA (Almacen), DANIELA (Supervisor). Clave `123456`.
+   - **Stored Procedure**: Crear `sp_ValidarUsuario` que use `LTRIM/RTRIM` para comparar credenciales.
+   - Configuración: IP `10.0.0.15`, Puerto `1433`, Usuario `JUANCITO`, Pass `123456`.
+
+2. **WEB API (ASP.NET Core)**:
+   - Soporte para **Swagger UI** en `/swagger`.
+   - Endpoint `POST /api/auth/login`: Usar `[JsonPropertyName]` para que los campos del JSON sean minúsculas (`usuario`, `clave`, `rol`).
+   - El controlador debe imprimir `Console.WriteLine` para depurar qué datos recibe.
+   - Debe aceptar conexiones externas (`dotnet run --urls=http://0.0.0.0:5000`).
+
+3. **APP MAUI (Android/Windows)**:
+   - **Configuración Crítica Android**: Incluir `android:usesCleartextTraffic="true"` en el `AndroidManifest.xml`.
+   - **Patrón MVVM**: Separar lógica de las vistas.
+   - **JSON**: Configurar `JsonSerializerOptions` con `PropertyNameCaseInsensitive = true`.
+   - **Selector de IP**: Botones para `10.0.2.2` (Emulador), `localhost` (PC) y `10.0.0.15` (Red/Físico).
+   - **Autorización**: El Administrador entra a todo. Los demás solo a su módulo. Mostrar alerta de 'Acceso Denegado' con el nombre del rol si el permiso falla.
+
+4. **MANUAL Y SCRIPTS**: Incluir guía paso a paso, scripts SQL completos y comandos de terminal para los 3 entornos (Windows, Emulador, Físico)."

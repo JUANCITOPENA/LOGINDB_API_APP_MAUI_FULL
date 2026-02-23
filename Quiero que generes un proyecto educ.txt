@@ -1,0 +1,33 @@
+Quiero que generes un proyecto educativo paso a paso que incluya:
+
+1. **Base de datos en SQL Server**: Con la IP: 10.0.0.15, Usuario: JUANCITO, pass:123456, port: 1433
+
+   - Crear una base de datos llamada `LoginDB`.
+   - Dos tablas:
+     - `Usuarios` (Id, NombreUsuario, Clave, RolId).
+     - `Roles` (RolId, NombreRol).
+   - Relaciones: `Usuarios.RolId` → `Roles.RolId`.
+   - CRUD completo para ambas tablas (INSERT, SELECT, UPDATE, DELETE).
+   - Consultas básicas (listar usuarios, roles) y avanzadas (JOIN para mostrar usuario con su rol).
+   - Vista que muestre todos los usuarios con su rol.
+
+2. **API en C# (ASP.NET Core Web API)**:
+
+   - CRUD completo para `Usuarios` y `Roles`.
+   - Endpoints REST: `/api/usuarios` y `/api/roles`.
+   - Validación básica de login: recibir usuario y clave, devolver rol si es válido.
+
+3. **Aplicación en MAUI (C# + XAML)**:
+
+   - Pantalla de login con dos `Entry` (usuario y clave) y un `Button`.
+   - Evento `Clicked` en el botón que:
+     - Llama al endpoint de login de la API.
+     - Si es válido, redirige a una página principal.
+     - Mostrar el rol del usuario en la nueva página.
+   - CRUD simple en la app para listar usuarios y roles en un `CollectionView`.
+
+4. **Requisitos de simplicidad**:
+
+   - Código lo más básico posible, sin librerías externas innecesarias.
+   - Comentarios explicativos en cada bloque.
+   - Ejemplos de consultas SQL y endpoints listos para probar.

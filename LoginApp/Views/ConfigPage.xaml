@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Views.ConfigPage"
+             Title="Configuración del Servidor"
+             BackgroundColor="#F3F3F3">
+
+    <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
+        
+        <Label Text="Seleccione el Servidor API" 
+               FontSize="22" 
+               HorizontalOptions="Center" 
+               TextColor="Black" 
+               FontAttributes="Bold" />
+
+        <Frame Padding="10" BorderColor="LightGray">
+            <VerticalStackLayout Spacing="15">
+                <Button Text="Servidor Principal (10.0.0.15)" 
+                        Clicked="OnIpSelected" 
+                        CommandParameter="http://10.0.0.15:5000/api/" 
+                        BackgroundColor="#4CAF50" />
+
+                <Button Text="Servidor Secundario (192.168.2.22)" 
+                        Clicked="OnIpSelected" 
+                        CommandParameter="http://192.168.2.22:5000/api/" 
+                        BackgroundColor="#2196F3" />
+
+                <Button Text="Emulador Android (10.0.2.2)" 
+                        Clicked="OnIpSelected" 
+                        CommandParameter="http://10.0.2.2:5000/api/" 
+                        BackgroundColor="#FF5722" />
+
+                <Button Text="Desarrollo Local (localhost)" 
+                        Clicked="OnIpSelected" 
+                        CommandParameter="http://localhost:5000/api/" 
+                        BackgroundColor="#9C27B0" />
+            </VerticalStackLayout>
+        </Frame>
+
+        <Label x:Name="lblStatus" 
+               Text="IP actual: http://localhost:5000/api/" 
+               HorizontalOptions="Center" 
+               TextColor="Gray" />
+
+        <Button Text="Continuar al Login" 
+                Clicked="OnContinueClicked" 
+                BackgroundColor="Black" 
+                TextColor="White" 
+                FontAttributes="Bold" />
+
+    </VerticalStackLayout>
+</ContentPage>

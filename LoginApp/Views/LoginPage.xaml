@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Views.LoginPage"
+             Title="Inicio de Sesión"
+             BackgroundColor="#F3F3F3">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+        
+        <Label Text="Bienvenido al Sistema" 
+               FontSize="24" 
+               HorizontalOptions="Center" 
+               TextColor="Black" 
+               FontAttributes="Bold" />
+
+        <Entry x:Name="txtUsuario" 
+               Placeholder="Nombre de Usuario" 
+               TextColor="Black" />
+
+        <Entry x:Name="txtClave" 
+               Placeholder="Contraseña" 
+               IsPassword="True" 
+               TextColor="Black" />
+
+        <Button Text="Iniciar Sesión" 
+                Clicked="OnLoginClicked" 
+                BackgroundColor="#2196F3" 
+                TextColor="White" />
+
+    </VerticalStackLayout>
+</ContentPage>

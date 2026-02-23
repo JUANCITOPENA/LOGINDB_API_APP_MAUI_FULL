@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Views.MenuPage"
+             Title="Menú Principal">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30">
+            
+            <Frame BackgroundColor="#2196F3" CornerRadius="10" Padding="15">
+                <VerticalStackLayout>
+                    <Label Text="{Binding Usuario, StringFormat='Bienvenido, {0}'}" FontSize="22" TextColor="White" FontAttributes="Bold" HorizontalOptions="Center" />
+                    <Label Text="{Binding Rol, StringFormat='Acceso: {0}'}" FontSize="16" TextColor="White" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label Text="Módulos del Sistema" FontSize="18" FontAttributes="Bold" Margin="0,10,0,0" />
+
+            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="15" RowSpacing="15">
+                
+                <!-- Botón Administración -->
+                <Button Grid.Row="0" Grid.Column="0" Text="Panel Admin" 
+                        HeightRequest="100" BackgroundColor="#E91E63"
+                        Clicked="OnModuleClicked" CommandParameter="Administrador" />
+
+                <!-- Botón Ventas -->
+                <Button Grid.Row="0" Grid.Column="1" Text="Ventas" 
+                        HeightRequest="100" BackgroundColor="#FF9800"
+                        Clicked="OnModuleClicked" CommandParameter="Vendedor" />
+
+                <!-- Botón Almacén -->
+                <Button Grid.Row="1" Grid.Column="0" Text="Almacén" 
+                        HeightRequest="100" BackgroundColor="#4CAF50"
+                        Clicked="OnModuleClicked" CommandParameter="Almacen" />
+
+                <!-- Botón Supervisor -->
+                <Button Grid.Row="1" Grid.Column="1" Text="Supervisor" 
+                        HeightRequest="100" BackgroundColor="#9C27B0"
+                        Clicked="OnModuleClicked" CommandParameter="Supervisor" />
+            </Grid>
+
+            <Button Text="Cerrar Sesión" Clicked="OnLogoutClicked" 
+                    BackgroundColor="Gray" Margin="0,20,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Ob]j/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+project.assets.json
+*.nupkg
+*.publish.xml
+
+# MAUI
+Platforms/Android/obj/
+Platforms/iOS/obj/
+Platforms/MacCatalyst/obj/
+Platforms/Windows/obj/

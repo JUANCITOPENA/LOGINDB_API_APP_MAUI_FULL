@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Views.GenericModulePage">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+        <Frame x:Name="headerFrame" Padding="20">
+            <Label x:Name="lblTitulo" FontSize="26" FontAttributes="Bold" HorizontalOptions="Center" TextColor="White" />
+        </Frame>
+        
+        <Label Text="Este es un módulo protegido. Solo personal autorizado tiene acceso a esta vista." 
+               HorizontalOptions="Center" HorizontalTextAlignment="Center" />
+
+        <Button Text="Volver al Menú" Clicked="OnBackClicked" BackgroundColor="Black" />
+    </VerticalStackLayout>
+</ContentPage>
